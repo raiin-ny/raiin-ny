@@ -241,11 +241,9 @@ A full-stack machine-learning platform focused on time-series modeling, validati
   <a href="https://www.onlinejobs.ph/jobseekers/info/3660605">
     <img src="https://img.shields.io/badge/OnlineJobs.ph-Hire%20Me-1E88E5?style=for-the-badge" />
   </a>
-  <!-- Add LinkedIn once the profile exists:
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE/">
+  <a href="https://www.linkedin.com/in/rainidala">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  -->
   <a href="https://github.com/raiin-ny">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
