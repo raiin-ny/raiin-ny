@@ -210,7 +210,7 @@ A full-stack machine-learning platform focused on time-series modeling, validati
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=raiin-ny&theme=radical&hide_border=true"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=raiin-ny&theme=radical&hide_border=true&starting_year=2023"
     width="400"
     height="195"
   />
