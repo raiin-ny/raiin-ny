@@ -1,17 +1,21 @@
 <!-- ═══════════════ HERO ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B61FF,100:0A66C2&height=200&section=header&text=Hello%20World&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20Backend%20%7C%20AI%2FML%20Builder&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B61FF,100:0A66C2&height=200&section=header&text=Rain%20Idala&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20Backend%20%7C%20AI%2FML%20Builder&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <table align="center" border="0">
   <tr>
     <td valign="middle" align="left" width="55%">
       <h1>Greetings, I'm Rain Idala 👋</h1>
-      <h3>Full Stack Developer · Backend Engineer · AI/ML Builder</h3>
-      <p>Building full-stack applications, backend systems, developer tools, and AI-powered software.</p>
+      <p><b>Rainnier Jophet Idala III</b> (also written <i>Idala Rainnier Jophet III M</i>)</p>
+      <h3>Full Stack Developer · Backend Engineer · AI/ML Engineer</h3>
+      <p>Building full-stack applications, backend systems, developer tools, and AI-powered software: RAG engines, local LLM tooling, and time-series machine learning.</p>
       <p>
         <a href="mailto:idalarainnierjophet@gmail.com">
           <img src="https://img.shields.io/badge/Email-Contact-informational?style=flat-square&logo=gmail" />
+        </a>
+        <a href="https://raiin-ny.github.io/">
+          <img src="https://img.shields.io/badge/Website-raiin--ny.github.io-7B61FF?style=flat-square&logo=githubpages" />
         </a>
         <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%7C%20Backend%20%7C%20AI-blue?style=flat-square" />
         <img src="https://komarev.com/ghpvc/?username=raiin-ny&label=Profile%20views&color=7B61FF&style=flat-square" alt="Profile views" />
@@ -171,9 +175,9 @@ A personal AI engineering project focused on understanding software repositories
 
 ### 📈 Quantitative Intelligence & Time-Series ML Platform
 
-**Machine Learning & Model Evaluation Platform**
+**Machine Learning & Model Evaluation Platform (Forex & Macro Markets)**
 
-A full-stack machine-learning platform focused on time-series modeling, validation, explainability, and model evaluation.
+A full-stack machine-learning platform for forex and macro markets, focused on time-series modeling, validation, explainability, and model evaluation. Features combine daily price data, weekly COT reports, and seasonality.
 
 **Highlights:**
 
@@ -232,16 +236,24 @@ A full-stack machine-learning platform focused on time-series modeling, validati
   <a href="mailto:idalarainnierjophet@gmail.com">
     <img src="https://img.shields.io/badge/Email-idalarainnierjophet%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="[YOUR_LINKEDIN_URL]">
+  <a href="https://raiin-ny.github.io/">
+    <img src="https://img.shields.io/badge/Website-raiin--ny.github.io-7B61FF?style=for-the-badge&logo=githubpages&logoColor=white" />
+  </a>
+  <a href="https://www.onlinejobs.ph/jobseekers/info/3660605">
+    <img src="https://img.shields.io/badge/OnlineJobs.ph-Hire%20Me-1E88E5?style=for-the-badge" />
+  </a>
+  <!-- Add LinkedIn once the profile exists:
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  -->
   <a href="https://github.com/raiin-ny">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Open to full-stack, backend, and AI engineering opportunities.</sub>
+  <sub>Rain Idala (Rainnier Jophet Idala III) · Open to full-stack, backend, and AI engineering opportunities.</sub>
 </p>
 
 <br/>
