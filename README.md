@@ -1,15 +1,14 @@
 <!-- ═══════════════ HERO ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B61FF,100:0A66C2&height=200&section=header&text=Rain%20Idala&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20Backend%20%7C%20AI%2FML%20Builder&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B61FF,100:0A66C2&height=200&section=header&text=Hello%20World&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20Backend%20%7C%20AI%2FML%20Builder&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <table align="center" border="0">
   <tr>
     <td valign="middle" align="left" width="55%">
       <h1>Greetings, I'm Rain Idala 👋</h1>
-      <p><b>Rainnier Jophet Idala III</b> (also written <i>Idala Rainnier Jophet III M</i>)</p>
-      <h3>Full Stack Developer · Backend Engineer · AI/ML Engineer</h3>
-      <p>Building full-stack applications, backend systems, developer tools, and AI-powered software: RAG engines, local LLM tooling, and time-series machine learning.</p>
+      <h3>Full Stack Developer · Backend Engineer · AI/ML Builder</h3>
+      <p>Building full-stack applications, backend systems, developer tools, and AI-powered software.</p>
       <p>
         <a href="mailto:idalarainnierjophet@gmail.com">
           <img src="https://img.shields.io/badge/Email-Contact-informational?style=flat-square&logo=gmail" />
@@ -175,9 +174,9 @@ A personal AI engineering project focused on understanding software repositories
 
 ### 📈 Quantitative Intelligence & Time-Series ML Platform
 
-**Machine Learning & Model Evaluation Platform (Forex & Macro Markets)**
+**Machine Learning & Model Evaluation Platform**
 
-A full-stack machine-learning platform for forex and macro markets, focused on time-series modeling, validation, explainability, and model evaluation. Features combine daily price data, weekly COT reports, and seasonality.
+A full-stack machine-learning platform focused on time-series modeling, validation, explainability, and model evaluation.
 
 **Highlights:**
 
