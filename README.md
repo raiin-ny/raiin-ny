@@ -7,7 +7,7 @@
   <tr>
     <td valign="middle" align="left" width="55%">
       <h1>Greetings, I'm Rain Idala 👋</h1>
-      <h3>Project Manager · Software Engineer · Full Stack Developer</h3>
+      <h4>Project Manager · Software Engineer · Full Stack Developer</h4>
       <p>Building full-stack applications, backend systems, developer tools, and AI-powered software.</p>
       <p>
         <a href="mailto:idalarainnierjophet@gmail.com">
